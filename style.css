@@ -1395,19 +1395,26 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
     display: flex;
     flex-direction: column;
     align-items: stretch;
+    gap: 18px;
+    padding: 16px !important;
     margin-inline: auto;
   }
   .project-showcase .project-art {
     box-sizing: border-box;
+    width: 100% !important;
     max-width: 100%;
     flex: 0 0 auto;
-    margin-inline: auto;
+    margin: 0 !important;
   }
   .project-showcase > .project-info {
     flex: 0 0 auto;
-    width: 100%;
+    width: 100% !important;
     max-width: 100%;
+    margin: 0 !important;
   }
+  .project-showcase .project-topline,
+  .project-showcase .project-chips,
+  .project-showcase .project-actions { width: 100%; }
   .project-showcase .assistantify-logo {
     display: block;
     width: min(100%, 260px);

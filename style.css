@@ -1398,8 +1398,16 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   .project-showcase .project-art {
     box-sizing: border-box;
     max-width: 100%;
+    grid-column: 1;
+    grid-row: auto;
     justify-self: center;
     margin-inline: auto;
+  }
+  .project-showcase > .project-info {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100%;
+    max-width: 100%;
   }
   .project-showcase .assistantify-logo {
     display: block;

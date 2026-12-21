@@ -1389,7 +1389,26 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
 
   .project-showcase, .project-showcase .project-art, .project-info,
   .project-actions, .project-actions .figma-link { width: 100%; min-width: 0; }
-  .project-showcase .project-art { max-width: 100%; }
+  /* Center the project card and artwork precisely inside the phone content width. */
+  .project-showcase {
+    box-sizing: border-box;
+    margin-inline: auto;
+    justify-items: stretch;
+  }
+  .project-showcase .project-art {
+    box-sizing: border-box;
+    max-width: 100%;
+    justify-self: center;
+    margin-inline: auto;
+  }
+  .project-showcase .assistantify-logo {
+    display: block;
+    width: min(100%, 260px);
+    height: 100%;
+    margin-inline: auto;
+    object-fit: contain;
+    object-position: center;
+  }
   .project-actions .figma-link { flex-basis: auto; }
   .contact-grid, .contact-details .contact-method { min-width: 0; max-width: 100%; }
   .footer { width: calc(100% - 36px); max-width: 100%; }

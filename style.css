@@ -1392,20 +1392,19 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   /* Center the project card and artwork precisely inside the phone content width. */
   .project-showcase {
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
     margin-inline: auto;
-    justify-items: stretch;
   }
   .project-showcase .project-art {
     box-sizing: border-box;
     max-width: 100%;
-    grid-column: 1;
-    grid-row: auto;
-    justify-self: center;
+    flex: 0 0 auto;
     margin-inline: auto;
   }
   .project-showcase > .project-info {
-    grid-column: 1;
-    grid-row: auto;
+    flex: 0 0 auto;
     width: 100%;
     max-width: 100%;
   }

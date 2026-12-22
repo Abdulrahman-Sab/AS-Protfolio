@@ -1428,3 +1428,24 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   .contact-grid, .contact-details .contact-method { min-width: 0; max-width: 100%; }
   .footer { width: calc(100% - 36px); max-width: 100%; }
 }
+
+/* Portrait first on compact screens; portrait left on desktop. */
+@media (min-width: 901px) {
+  .hero { grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); }
+  .hero-visual { grid-column: 1; grid-row: 1; }
+  .hero-copy { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 900px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+  }
+  .hero-visual {
+    order: -1;
+    width: 100%;
+    margin-top: 0;
+  }
+  .hero-copy { order: 0; width: 100%; }
+}

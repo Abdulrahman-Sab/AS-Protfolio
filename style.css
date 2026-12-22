@@ -539,8 +539,9 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
 .project-chips span { padding: 7px 10px; border: 1px solid #4B595F; border-radius: 999px; color: #E3EBEC; background: rgba(174,200,202,.09); font: 9px "DM Mono",monospace; }
 .project-showcase .figma-link { margin-top: 22px; }
 @media(max-width:850px) {
-  .project-showcase { grid-template-columns: minmax(190px,.7fr) minmax(0,1.3fr); gap: 24px; padding: 20px; }
-  .project-showcase .project-art { height: 280px; }
+  .project-showcase { grid-template-columns: minmax(0,1fr); align-items: stretch; gap: 22px; padding: 20px; }
+  .project-showcase .project-art { width: 100%; height: clamp(240px,40vw,360px); }
+  .project-showcase > .project-info { width: 100%; min-width: 0; }
   .project-showcase .project-info p { font-size: 11px; }
 }
 @media(max-width:650px) {

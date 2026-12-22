@@ -1463,3 +1463,38 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   #contact .contact-details .contact-method { grid-template-columns: 42px minmax(0, 1fr) 28px; }
 }
 
+/* Center every project element within one equal mobile inset. */
+@media (max-width: 650px) {
+  #work .project-showcase {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    width: 100%;
+    max-width: 100%;
+    padding: 16px !important;
+    margin-inline: auto;
+    box-sizing: border-box;
+  }
+  #work .project-showcase > .project-art,
+  #work .project-showcase > .project-info,
+  #work .project-showcase .project-actions {
+    width: 100% !important;
+    min-width: 0;
+    max-width: 100%;
+    margin-inline: 0;
+  }
+  #work .project-showcase .project-art {
+    height: clamp(210px, 72vw, 300px);
+    flex: 0 0 auto;
+  }
+  #work .project-showcase .assistantify-logo {
+    display: block;
+    width: min(100%, 260px);
+    height: 100%;
+    margin-inline: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+

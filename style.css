@@ -1449,3 +1449,7 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   }
   .hero-copy { order: 0; width: 100%; }
 }
+
+/* Draw the hero action arrow consistently across platforms. */
+.button-arrow { display: block; width: 16px; height: 16px; flex: 0 0 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .22s ease; }
+.button:hover .button-arrow { transform: translate(2px,2px); }

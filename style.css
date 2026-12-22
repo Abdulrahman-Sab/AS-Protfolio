@@ -1450,3 +1450,16 @@ main > section.section-wrap:not(.hero):not(.ticker) { box-shadow: 0 0 0 100vmax 
   .hero-copy { order: 0; width: 100%; }
 }
 
+/* Keep the contact copy and channel list full width on phones. */
+@media (max-width: 650px) {
+  #contact .contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+  }
+  #contact .contact-details { width: 100%; min-width: 0; }
+  #contact .contact-details .contact-method { grid-template-columns: 42px minmax(0, 1fr) 28px; }
+}
+
